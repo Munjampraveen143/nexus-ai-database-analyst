@@ -14,7 +14,9 @@ The platform also provides an interactive business intelligence dashboard for mo
 
 Watch NEXUS AI in action:
 
-▶️ **[Watch NEXUS AI – Full Project Demonstration](demo/nexus-ai-demo.mp4)**
+## 🎥 Project Demonstration
+
+[▶ Watch NEXUS AI – Full Project Demonstration](demo/nexus-ai-demo.mp4)
 
 The demonstration covers the interactive dashboard, AI-powered database analysis, natural-language SQL generation, query execution, and business insights.
 
