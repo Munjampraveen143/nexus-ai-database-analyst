@@ -64,3 +64,7 @@ node_modules/
 # Generated reports
 generated_reports/*
 !generated_reports/.gitkeep
+
+# Environment configuration
+.env
+.env.*
