@@ -1,6 +1,6 @@
 # 🚀 NEXUS AI – AI-Powered Database Analyst
 
-**An AI-powered database analysis platform that transforms natural-language questions into actionable database insights.**
+**An AI-powered database analysis platform that transforms natural-language questions into actionable business insights.**
 
 NEXUS AI is an intelligent database analyst built using **Python, Ollama (Qwen2.5:7B), Model Context Protocol (MCP), Microsoft SQL Server, FastAPI, and Streamlit**.
 
@@ -8,7 +8,7 @@ It enables users to interact with SQL Server databases using natural language, p
 
 ---
 
-# 📌 Project Overview
+## 📌 Project Overview
 
 NEXUS AI simplifies database analysis by combining Large Language Models (LLMs), MCP tools, SQL Server, and business intelligence capabilities.
 
@@ -26,9 +26,9 @@ The AI agent interprets the question, identifies relevant database tables, selec
 
 ---
 
-# ✨ Key Features
+## ✨ Key Features
 
-## 🤖 1. AI-Powered Database Analyst
+### 🤖 1. AI-Powered Database Analyst
 
 - Natural-language database interaction.
 - AI-powered SQL query generation.
@@ -37,7 +37,7 @@ The AI agent interprets the question, identifies relevant database tables, selec
 - Business insights from database records.
 - Metric-focused query interpretation.
 
-## 🗄️ 2. SQL Server Integration
+### 🗄️ 2. SQL Server Integration
 
 - Microsoft SQL Server connectivity.
 - Automatic schema discovery.
@@ -46,7 +46,7 @@ The AI agent interprets the question, identifies relevant database tables, selec
 - SQL query execution.
 - Read-only analytical query validation.
 
-## 📊 3. Interactive Business Intelligence Dashboard
+### 📊 3. Interactive Business Intelligence Dashboard
 
 - Overall business performance metrics.
 - Revenue and order KPIs.
@@ -57,7 +57,7 @@ The AI agent interprets the question, identifies relevant database tables, selec
 - Top 5 customer and product analysis.
 - Interactive charts and visualizations.
 
-## 🔍 4. Data Profiling and Quality Analysis
+### 🔍 4. Data Profiling and Quality Analysis
 
 - Table profiling.
 - Missing-value detection.
@@ -67,7 +67,7 @@ The AI agent interprets the question, identifies relevant database tables, selec
 - Numeric and categorical analysis.
 - Data quality insights.
 
-## 🔌 5. Model Context Protocol (MCP)
+### 🔌 5. Model Context Protocol (MCP)
 
 - SQL Server MCP tools.
 - Analytics MCP tools.
@@ -75,14 +75,14 @@ The AI agent interprets the question, identifies relevant database tables, selec
 - Structured tool execution.
 - Separation of AI reasoning and database operations.
 
-## 📄 6. Report Generation
+### 📄 6. Report Generation
 
 - Analytical report generation.
 - PDF report support.
 - Excel report support.
 - Structured analysis results.
 
-## 🔐 7. SQL Security
+### 🔐 7. SQL Security
 
 - SQL query validation.
 - Read-only analytical execution.
@@ -91,45 +91,45 @@ The AI agent interprets the question, identifies relevant database tables, selec
 
 ---
 
-# 🖥️ Application Screenshots
+# 📸 NEXUS AI – Project Screenshot Outputs
 
-Explore the different modules of the NEXUS AI application.
+Explore the actual application outputs, dashboard visualizations, business intelligence reports, and AI analyst interface.
 
-## 1. Complete Dashboard Overview
+### 1. Complete Dashboard Overview
 
-![NEXUS AI Full Dashboard](screenshots/01-full-dashboard.png)
+![NEXUS AI Full Dashboard](project-screenshot-outputs/01-full-dashboard.png)
 
-## 2. Business Intelligence Dashboard
+### 2. Business Intelligence Dashboard
 
-![Business Intelligence Dashboard](screenshots/02-dashboard.png)
+![Business Intelligence Dashboard](project-screenshot-outputs/02-dashboard.png)
 
-## 3. Revenue and Order Trends
+### 3. Revenue and Order Trends
 
-![Revenue Trends](screenshots/03-revenue-trends.png)
+![Revenue Trends](project-screenshot-outputs/03-revenue-trends.png)
 
-## 4. Revenue Distribution Analysis
+### 4. Revenue Distribution Analysis
 
-![Revenue Distribution](screenshots/04-revenue-distribution.png)
+![Revenue Distribution](project-screenshot-outputs/04-revenue-distribution.png)
 
-## 5. Top Performers Analysis
+### 5. Top Performers Analysis
 
-![Top Performers](screenshots/05-top-performers.png)
+![Top Performers](project-screenshot-outputs/05-top-performers.png)
 
-## 6. Customer and Order Analysis
+### 6. Customer and Order Analysis
 
-![Customer Orders](screenshots/06-customer-orders.png)
+![Customer Orders](project-screenshot-outputs/06-customer-orders.png)
 
-## 7. Product and Country Analysis
+### 7. Product and Country Analysis
 
-![Product and Country Analysis](screenshots/07-product-country.png)
+![Product and Country Analysis](project-screenshot-outputs/07-product-country.png)
 
-## 8. AI Database Analyst
+### 8. AI Database Analyst
 
-![AI Database Analyst](screenshots/08-ai-analyst.png)
+![AI Database Analyst](project-screenshot-outputs/08-ai-analyst.png)
 
 ---
 
-# 🏗️ System Architecture
+## 🏗️ System Architecture
 
 ```text
                     USER
@@ -169,7 +169,7 @@ Explore the different modules of the NEXUS AI application.
 
 ---
 
-# 🛠️ Technology Stack
+## 🛠️ Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -189,7 +189,7 @@ Explore the different modules of the NEXUS AI application.
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```text
 ai-database-analyst-mcp/
@@ -232,7 +232,7 @@ ai-database-analyst-mcp/
 ├── semantic_model/
 │   └── model_builder.py
 │
-├── screenshots/
+├── project-screenshot-outputs/
 │   ├── 01-full-dashboard.png
 │   ├── 02-dashboard.png
 │   ├── 03-revenue-trends.png
@@ -256,13 +256,13 @@ ai-database-analyst-mcp/
 
 ---
 
-# 🗃️ Database Design
+## 🗃️ Database Design
 
 NEXUS AI uses Microsoft SQL Server with the database:
 
 `AIAnalystDB`
 
-## Database Tables
+### Database Tables
 
 | Table | Description |
 |---|---|
@@ -271,7 +271,7 @@ NEXUS AI uses Microsoft SQL Server with the database:
 | Orders | Customer orders and order dates |
 | OrderItems | Product quantities and order item prices |
 
-## Database Relationships
+### Database Relationships
 
 ```text
 Customers
@@ -292,7 +292,7 @@ Customers
  Products
 ```
 
-## Revenue Calculation
+### Revenue Calculation
 
 Revenue is calculated using the quantity and unit price of each order item.
 
@@ -304,11 +304,11 @@ FROM dbo.OrderItems AS oi;
 
 ---
 
-# ⚙️ Installation and Setup
+## ⚙️ Installation and Setup
 
 Follow these steps to run NEXUS AI locally.
 
-## 1. Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Munjampraveen143/nexus-ai-database-analyst.git
@@ -316,7 +316,7 @@ git clone https://github.com/Munjampraveen143/nexus-ai-database-analyst.git
 cd ai-database-analyst-mcp
 ```
 
-## 2. Create a Virtual Environment
+### 2. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
@@ -328,13 +328,13 @@ Activate the environment in Windows PowerShell:
 .\.venv\Scripts\Activate.ps1
 ```
 
-## 3. Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 4. Install Ollama
+### 4. Install Ollama
 
 Download Ollama:
 
@@ -354,7 +354,7 @@ ollama list
 
 Ensure Ollama is running locally.
 
-## 5. Configure SQL Server
+### 5. Configure SQL Server
 
 Create or configure the SQL Server database:
 
@@ -379,7 +379,7 @@ DB_DRIVER=ODBC Driver 17 for SQL Server
 
 **Security:** Replace the placeholders with your actual configuration. Never upload `.env` or real credentials to GitHub.
 
-## 6. Start the FastAPI Backend
+### 6. Start the FastAPI Backend
 
 Open a new terminal in the project directory.
 
@@ -395,7 +395,7 @@ API Documentation:
 
 http://127.0.0.1:8000/docs
 
-## 7. Start the Streamlit Frontend
+### 7. Start the Streamlit Frontend
 
 Open another terminal.
 
@@ -417,7 +417,7 @@ http://localhost:8501
 
 ---
 
-# 🎥 Project Demo
+## 🎥 Project Demo
 
 Watch the NEXUS AI application demonstration.
 
@@ -425,7 +425,7 @@ Watch the NEXUS AI application demonstration.
 
 ---
 
-# 🔒 Security Considerations
+## 🔒 Security Considerations
 
 - Store credentials in environment variables.
 - Never commit `.env` files.
@@ -436,7 +436,7 @@ Watch the NEXUS AI application demonstration.
 
 ---
 
-# 🚀 Future Enhancements
+## 🚀 Future Enhancements
 
 - Advanced AI-driven business insights.
 - More natural-language analytical capabilities.
@@ -448,7 +448,7 @@ Watch the NEXUS AI application demonstration.
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Praveen Kumar M**
 
@@ -462,7 +462,7 @@ https://linkedin.com/in/munjam-praveen-kumar-5a9023355
 
 ---
 
-# ⭐ Support
+## ⭐ Support
 
 If you find this project useful, consider giving the repository a ⭐ on GitHub.
 
